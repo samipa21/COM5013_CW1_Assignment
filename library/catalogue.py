@@ -9,6 +9,7 @@ LOAN_DAYS = 14
 
 
 class LibraryError(Exception):
+        """Raised when a request breaks a library rule."""
 
 
 def _title_key(item):
