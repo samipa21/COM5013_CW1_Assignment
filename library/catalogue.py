@@ -50,7 +50,6 @@ class Library:
         return item
 
     def find_by_id(self, item_id):
-        """Average O(1)."""
         return self._items.get(item_id)
 
     def search_title(self, prefix):
